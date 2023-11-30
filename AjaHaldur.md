@@ -1,4 +1,4 @@
-_Tere tulemast AjaHalduri – teie ettevõtte usaldusväärseks partneriks töögraafikute ja töötundide haldamisel! AjaHaldur pakub lihtsat ja tõhusat viisi ettevõtetele, et jälgida tööaega, koostada graafikuid ning hõlpsasti jälgida ja analüüsida töötajate tegevust._
+_AjaHaldur – teie ettevõtte usaldusväärseks partneriks töögraafikute ja töötundide haldamisel! AjaHaldur pakub lihtsat ja tõhusat viisi ettevõtetele, et jälgida tööaega, koostada graafikuid ning hõlpsasti jälgida ja analüüsida töötajate tegevust._
 
 
 # AjaHaldur rakenduse tutvustus
