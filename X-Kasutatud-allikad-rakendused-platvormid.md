@@ -1,0 +1,16 @@
+# Disainimisel suurimad abilised
+* Rakenduse disaini ja ka prototüübi tegime **Figma**s _/rakendus, platvorm(?)/_
+* Ikoonid **lucide.dev** _/veeileht/_
+* Paljud _basic_ komponendid **ui.shadcn.com** _/veebileht/_
+
+# Koodi kirjutamisel suurimad abilised
+* **Visual Studio Code** _/rakendus/_
+* **Stackoverflow.com** _/veebileht/_
+* **ReactRouter.com** _/veebileht/_
+* **W3Schools.com** _/veebileht/_
+
+# Muu
+* Peamine suhtluskanal on **Discord** _/rakendus/_
+* Osa suhtlust käis läbi ka **Messenger**ist _/rakendus/_
+* Ülesannete jagamine, _issue_-de lahendamine/ projekti haldus käis läbi **Notion**-i _/rakendus/_
+* Koodi jagamine **GitHub**-is _/rakendus, platvorm(?)/_
