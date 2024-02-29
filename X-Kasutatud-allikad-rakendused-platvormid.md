@@ -12,5 +12,5 @@
 # Muu
 * Peamine suhtluskanal on **Discord** _/rakendus/_
 * Osa suhtlust käis läbi ka **Messenger**ist _/rakendus/_
-* Ülesannete jagamine, _issue_-de lahendamine/ projekti haldus käis läbi **Notion**-i _/rakendus/_
-* Koodi jagamine **GitHub**-is _/rakendus, platvorm(?)/_
+* Ülesannete jagamine/ projekti haldus käis läbi **Notion**-i _/rakendus/_
+* Koodi jagamine ja _issue_-de lahendamine **GitHub**-is _/rakendus, platvorm(?)/_
