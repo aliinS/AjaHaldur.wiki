@@ -2,6 +2,7 @@
 
 
 #Rakenduse analüüs. Kas üldse on vajalik? Miks? Milleks? Kuidas? 
+Töö eesmärk ja olulisusu.
 ##Turu analüüs.
 
 
