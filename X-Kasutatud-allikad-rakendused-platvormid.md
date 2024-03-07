@@ -1,13 +1,14 @@
 # Disainimisel suurimad abilised
 * Rakenduse disaini ja ka prototüübi tegime **Figma**s _/rakendus, platvorm(?)/_
-* Ikoonid **lucide.dev** _/veeileht/_
-* Paljud _basic_ komponendid **ui.shadcn.com** _/veebileht/_
 
 # Koodi kirjutamisel suurimad abilised
 * **Visual Studio Code** _/rakendus/_
 * **Stackoverflow.com** _/veebileht/_
 * **ReactRouter.com** _/veebileht/_
 * **W3Schools.com** _/veebileht/_
+* Paljud _basic_ komponendid **ui.shadcn.com** _/veebileht/_
+* Mõned komponendid **radix.ui.com** _/veebileht/_
+* Kasutatud ikoonid **lucide.dev** _/veeileht/_
 
 # Muu
 * Peamine suhtluskanal on **Discord** _/rakendus/_
