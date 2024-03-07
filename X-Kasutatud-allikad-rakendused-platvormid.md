@@ -1,5 +1,7 @@
 # Disainimisel suurimad abilised
-* Rakenduse disaini ja ka prototüübi tegime **Figma**s _/rakendus, platvorm(?)/_
+* Rakenduse disaini ja ka prototüübi tegime **Figma**-s _/rakendus, platvorm(?)/_
+* **colorkit.co** oli suurim abimees värvide valikud _/veebileht/_
+* Logo jaoks andis inspiratsiooni vahva _AI-powered platform_ **looka.com** _/veebileht/_
 
 # Koodi kirjutamisel suurimad abilised
 * **Visual Studio Code** _/rakendus/_
