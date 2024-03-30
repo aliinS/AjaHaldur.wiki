@@ -11,9 +11,13 @@
 * Paljud _basic_ komponendid **ui.shadcn.com** _/veebileht/_
 * Mõned komponendid **radix.ui.com** _/veebileht/_
 * Kasutatud ikoonid **lucide.dev** _/veeileht/_
+* **Copilot** _/funtsioon? rakendus?/_
+
 
 # Muu
 * Peamine suhtluskanal on **Discord** _/rakendus/_
 * Osa suhtlust käis läbi ka **Messenger**ist _/rakendus/_
 * Ülesannete jagamine/ projekti haldus käis läbi **Notion**-i _/rakendus/_
 * Koodi jagamine ja _issue_-de lahendamine **GitHub**-is _/rakendus, platvorm(?)/_
+* Nõuanded ja soovitused igal ajal iga asja kohta **chat.openai.com** _/tehisintellekti platvorm/_
+* Nõuanded ja soovitused igal ajal iga asja kohta **gemini.google.com** _/tehisintellekti platvorm/_
