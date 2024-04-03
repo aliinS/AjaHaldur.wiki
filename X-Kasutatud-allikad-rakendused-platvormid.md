@@ -21,3 +21,4 @@
 * Koodi jagamine ja _issue_-de lahendamine **GitHub**-is _/rakendus, platvorm(?)/_
 * Nõuanded ja soovitused igal ajal iga asja kohta **chat.openai.com** _/tehisintellekti platvorm/_
 * Nõuanded ja soovitused igal ajal iga asja kohta **gemini.google.com** _/tehisintellekti platvorm/_
+* Veebilehel kasutusel olevad pildid on loodud AI-ga **picsart.com** _/tehisintellekti platvorm/_
